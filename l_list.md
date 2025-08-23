@@ -1,5 +1,5 @@
 just use your mind&mouse to rem with hand
-2+2 (3) +2
+3+3 (+3
 - [ ] 第1讲 行列式
   - [ ] 一、定义、性质与定理
   - [ ] 二、具体型行列式的计算：aij已给出
